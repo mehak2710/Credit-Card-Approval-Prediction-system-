@@ -1,0 +1,35 @@
+#MainMenu, footer, header {visibility: hidden;}
+.block-container {padding-top: 2rem; max-width: 640px;}
+
+.brand-row {display:flex; align-items:center; gap:10px; margin-bottom:1.25rem;}
+.brand-icon {width:36px; height:36px; border-radius:10px; background:#185FA5;
+             display:flex; align-items:center; justify-content:center; font-size:18px;}
+.brand-name {font-weight:600; font-size:16px; margin:0; line-height:1.2;}
+.brand-sub {font-size:12px; color:#888780; margin:0;}
+
+.section-label {font-size:12px; font-weight:600; color:#888780; text-transform:uppercase;
+                 letter-spacing:0.04em; margin: 0.5rem 0 0.25rem;}
+
+.result-card {border-radius:12px; padding:1.25rem 1.25rem 1rem; margin-top:0.5rem;}
+.result-approved {background: rgba(29,158,117,0.08); border:1px solid rgba(29,158,117,0.35);}
+.result-declined {background: rgba(226,75,74,0.08); border:1px solid rgba(226,75,74,0.35);}
+
+.result-top {display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;}
+.result-left {display:flex; align-items:center; gap:10px;}
+.result-badge {width:32px; height:32px; border-radius:50%; display:flex; align-items:center;
+                justify-content:center; font-size:16px;}
+.badge-approved {background: rgba(29,158,117,0.18); color:#0F6E56;}
+.badge-declined {background: rgba(226,75,74,0.18); color:#A32D2D;}
+.result-title {font-weight:600; font-size:15px; margin:0;}
+.result-sub {font-size:12px; color:#888780; margin:0;}
+.result-pct {font-size:22px; font-weight:600; margin:0;}
+
+.progress-track {height:8px; background:rgba(136,135,128,0.25); border-radius:4px; overflow:hidden; margin-bottom:14px;}
+.progress-fill-approved {height:100%; background:#1D9E75;}
+.progress-fill-declined {height:100%; background:#E24B4A;}
+
+.stat-grid {display:grid; grid-template-columns:repeat(3,1fr); gap:10px; border-top:1px solid rgba(136,135,128,0.25); padding-top:12px;}
+.stat-label {font-size:11px; color:#888780; margin:0 0 2px;}
+.stat-value {font-size:13px; font-weight:600; margin:0;}
+
+.disclaimer {font-size:11px; color:#888780; text-align:center; margin-top:12px;}
