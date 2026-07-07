@@ -21,7 +21,7 @@ It's designed as an end-to-end example: data → preprocessing → imbalance han
 
 ## Live demo
 
-🔗 [your-app-name.streamlit.app](https://your-app-name.streamlit.app) <!-- replace with your Streamlit Cloud URL after deploying -->
+🔗 [https://lbmml3mvok9wtgqzskgakc.streamlit.app/]
 
 ## How it works
 
